@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "id": "sener-cakmak-ortaokulu-kulami-turnuvasi",
+  "etkinlik": "ŞENER ÇAKMAK ORTAOKULU KULAMİ TURNUVASI",
+  "kategori": "Kulami Ortaokul Turnuvası (Deneme)",
+  "kunye": {
+   "organizator": "",
+   "direktor": "",
+   "hakem": "",
+   "sehir": "",
+   "tarih": ""
+  },
+  "durum": "bitti",
+  "durumYazi": "Tamamlandı",
+  "sporcu": 21,
+  "guncelleme": "2026-12-26T18:16:25.305Z",
+  "gizli": false
+ }
+]
