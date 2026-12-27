@@ -15,5 +15,22 @@
   "sporcu": 21,
   "guncelleme": "2026-12-26T18:37:06.179Z",
   "gizli": false
+ },
+ {
+  "id": "deneme-22",
+  "etkinlik": "DENEME 22",
+  "kategori": "DENEME 22",
+  "kunye": {
+   "organizator": "",
+   "direktor": "",
+   "hakem": "",
+   "sehir": "",
+   "tarih": ""
+  },
+  "durum": "suruyor",
+  "durumYazi": "1. tur oynanıyor",
+  "sporcu": 13,
+  "guncelleme": "2026-12-27T04:21:03.670Z",
+  "gizli": false
  }
 ]
