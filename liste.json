@@ -49,5 +49,22 @@
   "sporcu": 13,
   "guncelleme": "2026-12-27T05:20:15.760Z",
   "gizli": false
+ },
+ {
+  "id": "mangala-turnuvasi",
+  "etkinlik": "Mangala Turnuvası",
+  "kategori": "Mangala Turnuvası",
+  "kunye": {
+   "organizator": "",
+   "direktor": "",
+   "hakem": "",
+   "sehir": "",
+   "tarih": ""
+  },
+  "durum": "suruyor",
+  "durumYazi": "1. tur oynanıyor",
+  "sporcu": 10,
+  "guncelleme": "2026-12-27T07:20:35.053Z",
+  "gizli": false
  }
 ]
