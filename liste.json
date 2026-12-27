@@ -66,5 +66,22 @@
   "sporcu": 10,
   "guncelleme": "2026-12-27T07:20:35.053Z",
   "gizli": false
+ },
+ {
+  "id": "pentago-turnuvasi",
+  "etkinlik": "Pentago Turnuvası",
+  "kategori": "Pentago Turnuvası",
+  "kunye": {
+   "organizator": "",
+   "direktor": "",
+   "hakem": "",
+   "sehir": "",
+   "tarih": ""
+  },
+  "durum": "suruyor",
+  "durumYazi": "1. tur oynanıyor",
+  "sporcu": 8,
+  "guncelleme": "2026-12-27T07:22:10.458Z",
+  "gizli": false
  }
 ]
