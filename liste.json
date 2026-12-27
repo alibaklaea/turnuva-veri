@@ -32,5 +32,22 @@
   "sporcu": 13,
   "guncelleme": "2026-12-27T04:21:03.670Z",
   "gizli": false
+ },
+ {
+  "id": "deneme-3",
+  "etkinlik": "DENEME 3",
+  "kategori": "DENEME 3",
+  "kunye": {
+   "organizator": "",
+   "direktor": "",
+   "hakem": "",
+   "sehir": "",
+   "tarih": ""
+  },
+  "durum": "suruyor",
+  "durumYazi": "Başlamadı",
+  "sporcu": 13,
+  "guncelleme": "2026-12-27T05:16:33.008Z",
+  "gizli": false
  }
 ]
